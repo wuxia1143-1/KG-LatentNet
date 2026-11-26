@@ -1,0 +1,86 @@
+input_group,index,source_name,analysis_group,representation,baseline_imaging_only
+static_features,0,年龄,Other clinical context,baseline source feature,False
+static_features,1,性别,Other clinical context,baseline source feature,False
+static_features,2,体重（kg）,Other clinical context,baseline source feature,False
+static_features,3,具体既往疾病史,Other clinical context,baseline source feature,False
+static_features,4,烟龄,Other clinical context,baseline source feature,False
+static_features,5,酒龄,Other clinical context,baseline source feature,False
+static_features,6,BMI,Other clinical context,baseline source feature,False
+static_features,7,血压（mmHg）,Other clinical context,baseline source feature,False
+static_features,8,D-二聚体(ng/ml),Inflammation / coagulation,baseline source feature,False
+static_features,9,血小板（10^9/L),Inflammation / coagulation,baseline source feature,False
+static_features,10,中性粒细胞（10^9/L),Inflammation / coagulation,baseline source feature,False
+static_features,11,淋巴细胞（10^9/L),Inflammation / coagulation,baseline source feature,False
+static_features,12,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,baseline source feature,False
+static_features,13,神经元特异性烯醇化酶(ng/ml),Tumor biomarkers,baseline source feature,False
+static_features,14,鳞状细胞癌相关抗原(ng/ml),Tumor biomarkers,baseline source feature,False
+static_features,15,胃泌素释放肽前体(pg/ml),Tumor biomarkers,baseline source feature,False
+static_features,16,细胞角蛋白19片段(ng/ml),Tumor biomarkers,baseline source feature,False
+static_features,17,CRP(mg/L),Inflammation / coagulation,baseline source feature,False
+static_features,18,降钙素原（ng/ml）,Inflammation / coagulation,baseline source feature,False
+static_features,19,IL-6(pg/ml),Inflammation / coagulation,baseline source feature,False
+static_features,20,BNP(pg/ml),Cardiac biomarkers,baseline source feature,False
+static_features,21,高敏肌钙蛋白T(ug/L),Cardiac biomarkers,baseline source feature,False
+static_features,22,肾小球滤过率(ml/min/1.73m^2),Renal function,baseline source feature,False
+static_features,23,肌酐（µmol/L）,Renal function,baseline source feature,False
+static_features,24,脂蛋白a(mg/l),Lipids / glucose,baseline source feature,False
+static_features,25,游离三碘甲状腺原氨酸,Thyroid biomarkers,baseline source feature,False
+static_features,26,促甲状腺激素,Thyroid biomarkers,baseline source feature,False
+static_features,27,游离甲状腺素,Thyroid biomarkers,baseline source feature,False
+static_features,28,葡萄糖,Lipids / glucose,baseline source feature,False
+static_features,29,胆固醇,Lipids / glucose,baseline source feature,False
+static_features,30,低密度脂蛋白胆固醇,Lipids / glucose,baseline source feature,False
+static_features,31,甘油三酯,Lipids / glucose,baseline source feature,False
+static_features,32,高密度脂蛋白胆固醇,Lipids / glucose,baseline source feature,False
+static_features,33,肿瘤临床分期,Other clinical context,baseline source feature,False
+static_features,34,肿瘤TNM分期,Other clinical context,baseline source feature,False
+static_features,35,肿瘤病理类型,Other clinical context,baseline source feature,False
+static_features,36,肿瘤病理-分化程度,Other clinical context,baseline source feature,False
+static_features,37,LAD的SUVmax值,Baseline imaging,baseline source feature,True
+static_features,38,颈动脉,Baseline imaging,baseline source feature,True
+static_features,39,头臂干、锁骨下动脉、主动脉弓，升主动脉,Baseline imaging,baseline source feature,True
+static_features,40,LAD,Baseline imaging,baseline source feature,True
+static_features,41,LCX,Baseline imaging,baseline source feature,True
+static_features,42,RCA,Baseline imaging,baseline source feature,True
+static_features,43,胸主动脉,Baseline imaging,baseline source feature,True
+static_features,44,前降支,Baseline imaging,baseline source feature,True
+static_features,45,回旋支,Baseline imaging,baseline source feature,True
+static_features,46,右冠状动脉,Baseline imaging,baseline source feature,True
+dynamic_features,0,BMI,Other clinical context,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,1,BNP,Cardiac biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,2,CRP,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,3,D-二聚体,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,4,IL-6,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,7,中性粒细胞,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,8,事件,Other clinical context,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,9,低密度脂蛋白胆固醇,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,10,促甲状腺激素,Thyroid biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,11,是否新发心脑血管疾病,Other clinical context,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,12,检查项目,Other clinical context,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,13,淋巴细胞,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,14,游离三碘甲状腺原氨酸,Thyroid biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,15,游离甲状腺素,Thyroid biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,16,甘油三酯,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,17,神经元特异性烯醇化酶,Tumor biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,18,细胞角蛋白19片段,Tumor biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,19,肌酐,Renal function,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,20,肾小球滤过率,Renal function,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,21,胃泌素释放肽前体,Tumor biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,22,胆固醇,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,23,脂蛋白a,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,24,葡萄糖,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,25,血压,Other clinical context,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,26,血小板,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,27,降钙素原,Inflammation / coagulation,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,28,高密度脂蛋白胆固醇,Lipids / glucose,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,29,高敏肌钙蛋白T,Cardiac biomarkers,numeric source values; source qualitative-presence convention preserved,False
+dynamic_features,30,鳞状细胞癌相关抗原,Tumor biomarkers,numeric source values; source qualitative-presence convention preserved,False
+treatment_features,0,免疫治疗,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,1,化疗,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,2,常规用药（西/中药）,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,3,手术治疗,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,4,放疗,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,5,用药情况,Treatment history,"recorded event indicator, no dose data",False
+treatment_features,6,靶向治疗,Treatment history,"recorded event indicator, no dose data",False

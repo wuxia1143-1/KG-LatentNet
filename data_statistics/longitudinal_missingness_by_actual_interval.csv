@@ -1,0 +1,129 @@
+interval_start_month,interval_end_month,channel_index,feature,analysis_group,row_type,n_patients,n_observed_patients,n_missing_patients,missing_fraction
+3,9,0,BMI,Other clinical context,model_channel,439,206,233,0.5307517084
+9,15,0,BMI,Other clinical context,model_channel,264,69,195,0.7386363636
+15,21,0,BMI,Other clinical context,model_channel,139,33,106,0.7625899281
+21,27,0,BMI,Other clinical context,model_channel,66,13,53,0.8030303030
+3,9,1,BNP,Cardiac biomarkers,model_channel,439,58,381,0.8678815490
+9,15,1,BNP,Cardiac biomarkers,model_channel,264,24,240,0.9090909091
+15,21,1,BNP,Cardiac biomarkers,model_channel,139,15,124,0.8920863309
+21,27,1,BNP,Cardiac biomarkers,model_channel,66,7,59,0.8939393939
+3,9,2,CRP,Inflammation / coagulation,model_channel,439,81,358,0.8154897494
+9,15,2,CRP,Inflammation / coagulation,model_channel,264,32,232,0.8787878788
+15,21,2,CRP,Inflammation / coagulation,model_channel,139,14,125,0.8992805755
+21,27,2,CRP,Inflammation / coagulation,model_channel,66,8,58,0.8787878788
+3,9,3,D-二聚体,Inflammation / coagulation,model_channel,439,228,211,0.4806378132
+9,15,3,D-二聚体,Inflammation / coagulation,model_channel,264,93,171,0.6477272727
+15,21,3,D-二聚体,Inflammation / coagulation,model_channel,139,45,94,0.6762589928
+21,27,3,D-二聚体,Inflammation / coagulation,model_channel,66,20,46,0.6969696970
+3,9,4,IL-6,Inflammation / coagulation,model_channel,439,33,406,0.9248291572
+9,15,4,IL-6,Inflammation / coagulation,model_channel,264,5,259,0.9810606061
+15,21,4,IL-6,Inflammation / coagulation,model_channel,139,6,133,0.9568345324
+21,27,4,IL-6,Inflammation / coagulation,model_channel,66,2,64,0.9696969697
+3,9,5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,439,197,242,0.5512528474
+9,15,5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,264,104,160,0.6060606061
+15,21,5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,139,70,69,0.4964028777
+21,27,5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,66,25,41,0.6212121212
+3,9,6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,439,52,387,0.8815489749
+9,15,6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,264,32,232,0.8787878788
+15,21,6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,139,3,136,0.9784172662
+21,27,6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,66,4,62,0.9393939394
+3,9,7,中性粒细胞,Inflammation / coagulation,model_channel,439,296,143,0.3257403189
+9,15,7,中性粒细胞,Inflammation / coagulation,model_channel,264,154,110,0.4166666667
+15,21,7,中性粒细胞,Inflammation / coagulation,model_channel,139,77,62,0.4460431655
+21,27,7,中性粒细胞,Inflammation / coagulation,model_channel,66,31,35,0.5303030303
+3,9,8,事件,Other clinical context,model_channel,439,0,439,1.0000000000
+9,15,8,事件,Other clinical context,model_channel,264,0,264,1.0000000000
+15,21,8,事件,Other clinical context,model_channel,139,0,139,1.0000000000
+21,27,8,事件,Other clinical context,model_channel,66,0,66,1.0000000000
+3,9,9,低密度脂蛋白胆固醇,Lipids / glucose,model_channel,439,234,205,0.4669703872
+9,15,9,低密度脂蛋白胆固醇,Lipids / glucose,model_channel,264,89,175,0.6628787879
+15,21,9,低密度脂蛋白胆固醇,Lipids / glucose,model_channel,139,43,96,0.6906474820
+21,27,9,低密度脂蛋白胆固醇,Lipids / glucose,model_channel,66,12,54,0.8181818182
+3,9,10,促甲状腺激素,Thyroid biomarkers,model_channel,439,72,367,0.8359908884
+9,15,10,促甲状腺激素,Thyroid biomarkers,model_channel,264,45,219,0.8295454545
+15,21,10,促甲状腺激素,Thyroid biomarkers,model_channel,139,21,118,0.8489208633
+21,27,10,促甲状腺激素,Thyroid biomarkers,model_channel,66,6,60,0.9090909091
+3,9,11,是否新发心脑血管疾病,Other clinical context,model_channel,439,108,331,0.7539863326
+9,15,11,是否新发心脑血管疾病,Other clinical context,model_channel,264,70,194,0.7348484848
+15,21,11,是否新发心脑血管疾病,Other clinical context,model_channel,139,50,89,0.6402877698
+21,27,11,是否新发心脑血管疾病,Other clinical context,model_channel,66,33,33,0.5000000000
+3,9,12,检查项目,Other clinical context,model_channel,439,169,270,0.6150341686
+9,15,12,检查项目,Other clinical context,model_channel,264,98,166,0.6287878788
+15,21,12,检查项目,Other clinical context,model_channel,139,56,83,0.5971223022
+21,27,12,检查项目,Other clinical context,model_channel,66,27,39,0.5909090909
+3,9,13,淋巴细胞,Inflammation / coagulation,model_channel,439,296,143,0.3257403189
+9,15,13,淋巴细胞,Inflammation / coagulation,model_channel,264,154,110,0.4166666667
+15,21,13,淋巴细胞,Inflammation / coagulation,model_channel,139,77,62,0.4460431655
+21,27,13,淋巴细胞,Inflammation / coagulation,model_channel,66,31,35,0.5303030303
+3,9,14,游离三碘甲状腺原氨酸,Thyroid biomarkers,model_channel,439,70,369,0.8405466970
+9,15,14,游离三碘甲状腺原氨酸,Thyroid biomarkers,model_channel,264,43,221,0.8371212121
+15,21,14,游离三碘甲状腺原氨酸,Thyroid biomarkers,model_channel,139,21,118,0.8489208633
+21,27,14,游离三碘甲状腺原氨酸,Thyroid biomarkers,model_channel,66,6,60,0.9090909091
+3,9,15,游离甲状腺素,Thyroid biomarkers,model_channel,439,70,369,0.8405466970
+9,15,15,游离甲状腺素,Thyroid biomarkers,model_channel,264,44,220,0.8333333333
+15,21,15,游离甲状腺素,Thyroid biomarkers,model_channel,139,21,118,0.8489208633
+21,27,15,游离甲状腺素,Thyroid biomarkers,model_channel,66,6,60,0.9090909091
+3,9,16,甘油三酯,Lipids / glucose,model_channel,439,234,205,0.4669703872
+9,15,16,甘油三酯,Lipids / glucose,model_channel,264,88,176,0.6666666667
+15,21,16,甘油三酯,Lipids / glucose,model_channel,139,45,94,0.6762589928
+21,27,16,甘油三酯,Lipids / glucose,model_channel,66,12,54,0.8181818182
+3,9,17,神经元特异性烯醇化酶,Tumor biomarkers,model_channel,439,224,215,0.4897494305
+9,15,17,神经元特异性烯醇化酶,Tumor biomarkers,model_channel,264,100,164,0.6212121212
+15,21,17,神经元特异性烯醇化酶,Tumor biomarkers,model_channel,139,44,95,0.6834532374
+21,27,17,神经元特异性烯醇化酶,Tumor biomarkers,model_channel,66,18,48,0.7272727273
+3,9,18,细胞角蛋白19片段,Tumor biomarkers,model_channel,439,205,234,0.5330296128
+9,15,18,细胞角蛋白19片段,Tumor biomarkers,model_channel,264,93,171,0.6477272727
+15,21,18,细胞角蛋白19片段,Tumor biomarkers,model_channel,139,42,97,0.6978417266
+21,27,18,细胞角蛋白19片段,Tumor biomarkers,model_channel,66,20,46,0.6969696970
+3,9,19,肌酐,Renal function,model_channel,439,276,163,0.3712984055
+9,15,19,肌酐,Renal function,model_channel,264,131,133,0.5037878788
+15,21,19,肌酐,Renal function,model_channel,139,64,75,0.5395683453
+21,27,19,肌酐,Renal function,model_channel,66,25,41,0.6212121212
+3,9,20,肾小球滤过率,Renal function,model_channel,439,105,334,0.7608200456
+9,15,20,肾小球滤过率,Renal function,model_channel,264,48,216,0.8181818182
+15,21,20,肾小球滤过率,Renal function,model_channel,139,35,104,0.7482014388
+21,27,20,肾小球滤过率,Renal function,model_channel,66,14,52,0.7878787879
+3,9,21,胃泌素释放肽前体,Tumor biomarkers,model_channel,439,179,260,0.5922551253
+9,15,21,胃泌素释放肽前体,Tumor biomarkers,model_channel,264,78,186,0.7045454545
+15,21,21,胃泌素释放肽前体,Tumor biomarkers,model_channel,139,34,105,0.7553956835
+21,27,21,胃泌素释放肽前体,Tumor biomarkers,model_channel,66,15,51,0.7727272727
+3,9,22,胆固醇,Lipids / glucose,model_channel,439,224,215,0.4897494305
+9,15,22,胆固醇,Lipids / glucose,model_channel,264,83,181,0.6856060606
+15,21,22,胆固醇,Lipids / glucose,model_channel,139,39,100,0.7194244604
+21,27,22,胆固醇,Lipids / glucose,model_channel,66,11,55,0.8333333333
+3,9,23,脂蛋白a,Lipids / glucose,model_channel,439,214,225,0.5125284738
+9,15,23,脂蛋白a,Lipids / glucose,model_channel,264,83,181,0.6856060606
+15,21,23,脂蛋白a,Lipids / glucose,model_channel,139,39,100,0.7194244604
+21,27,23,脂蛋白a,Lipids / glucose,model_channel,66,10,56,0.8484848485
+3,9,24,葡萄糖,Lipids / glucose,model_channel,439,242,197,0.4487471526
+9,15,24,葡萄糖,Lipids / glucose,model_channel,264,103,161,0.6098484848
+15,21,24,葡萄糖,Lipids / glucose,model_channel,139,50,89,0.6402877698
+21,27,24,葡萄糖,Lipids / glucose,model_channel,66,17,49,0.7424242424
+3,9,25,血压,Other clinical context,model_channel,439,213,226,0.5148063781
+9,15,25,血压,Other clinical context,model_channel,264,70,194,0.7348484848
+15,21,25,血压,Other clinical context,model_channel,139,35,104,0.7482014388
+21,27,25,血压,Other clinical context,model_channel,66,13,53,0.8030303030
+3,9,26,血小板,Inflammation / coagulation,model_channel,439,296,143,0.3257403189
+9,15,26,血小板,Inflammation / coagulation,model_channel,264,154,110,0.4166666667
+15,21,26,血小板,Inflammation / coagulation,model_channel,139,77,62,0.4460431655
+21,27,26,血小板,Inflammation / coagulation,model_channel,66,31,35,0.5303030303
+3,9,27,降钙素原,Inflammation / coagulation,model_channel,439,42,397,0.9043280182
+9,15,27,降钙素原,Inflammation / coagulation,model_channel,264,11,253,0.9583333333
+15,21,27,降钙素原,Inflammation / coagulation,model_channel,139,7,132,0.9496402878
+21,27,27,降钙素原,Inflammation / coagulation,model_channel,66,4,62,0.9393939394
+3,9,28,高密度脂蛋白胆固醇,Lipids / glucose,model_channel,439,232,207,0.4715261959
+9,15,28,高密度脂蛋白胆固醇,Lipids / glucose,model_channel,264,88,176,0.6666666667
+15,21,28,高密度脂蛋白胆固醇,Lipids / glucose,model_channel,139,43,96,0.6906474820
+21,27,28,高密度脂蛋白胆固醇,Lipids / glucose,model_channel,66,11,55,0.8333333333
+3,9,29,高敏肌钙蛋白T,Cardiac biomarkers,model_channel,439,47,392,0.8929384966
+9,15,29,高敏肌钙蛋白T,Cardiac biomarkers,model_channel,264,19,245,0.9280303030
+15,21,29,高敏肌钙蛋白T,Cardiac biomarkers,model_channel,139,9,130,0.9352517986
+21,27,29,高敏肌钙蛋白T,Cardiac biomarkers,model_channel,66,5,61,0.9242424242
+3,9,30,鳞状细胞癌相关抗原,Tumor biomarkers,model_channel,439,208,231,0.5261958998
+9,15,30,鳞状细胞癌相关抗原,Tumor biomarkers,model_channel,264,96,168,0.6363636364
+15,21,30,鳞状细胞癌相关抗原,Tumor biomarkers,model_channel,139,47,92,0.6618705036
+21,27,30,鳞状细胞癌相关抗原,Tumor biomarkers,model_channel,66,22,44,0.6666666667
+3,9,,NLR combined,Inflammation / coagulation,derived_summary,439,249,190,0.4328018223
+9,15,,NLR combined,Inflammation / coagulation,derived_summary,264,136,128,0.4848484848
+15,21,,NLR combined,Inflammation / coagulation,derived_summary,139,73,66,0.4748201439
+21,27,,NLR combined,Inflammation / coagulation,derived_summary,66,29,37,0.5606060606

@@ -30,6 +30,18 @@ configs/local_endpoint_month_overrides.csv
 *.csv
 *.tsv
 
+# Public model schemas and frozen knowledge priors
+!/final_model/kg_latentnet/assets/input_feature_dictionary.csv
+!/final_model/kg_latentnet/assets/classical_tabular_dictionary.csv
+!/final_model/kg_latentnet/assets/deployed_prior_matrices.npz
+
+# Public aggregate missingness tables
+!/data_statistics/baseline_imaging_covariate_missingness.csv
+!/data_statistics/longitudinal_missingness_by_variable.csv
+!/data_statistics/longitudinal_missingness_by_followup_stratum.csv
+!/data_statistics/longitudinal_missingness_by_actual_interval.csv
+!/data_statistics/visit_level_missingness.csv
+
 # Archives and large external code drops
 *.zip
 *.tar

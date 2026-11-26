@@ -1,0 +1,11 @@
+static_index,feature,label_en,measurement,n_patients,n_observed_patients,n_missing_patients,missing_fraction
+37,LAD的SUVmax值,LAD SUVmax,SUVmax,444,121,323,0.7274774775
+38,颈动脉,Carotid artery,plaque,444,95,349,0.7860360360
+39,头臂干、锁骨下动脉、主动脉弓，升主动脉,"Brachiocephalic trunk, subclavian artery, aortic arch and ascending aorta",plaque,444,95,349,0.7860360360
+40,LAD,Left anterior descending coronary artery (LAD),plaque,444,121,323,0.7274774775
+41,LCX,Left circumflex coronary artery (LCX),plaque,444,37,407,0.9166666667
+42,RCA,Right coronary artery (RCA),plaque,444,32,412,0.9279279279
+43,胸主动脉,Thoracic aorta,calcification,444,409,35,0.0788288288
+44,前降支,Left anterior descending coronary artery (LAD),calcification,444,409,35,0.0788288288
+45,回旋支,Left circumflex coronary artery (LCX),calcification,444,409,35,0.0788288288
+46,右冠状动脉,Right coronary artery (RCA),calcification,444,409,35,0.0788288288

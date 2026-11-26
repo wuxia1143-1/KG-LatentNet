@@ -1,0 +1,33 @@
+channel_index,feature,analysis_group,row_type,n_patients,n_observed_patients,n_missing_patients,missing_fraction
+0,BMI,Other clinical context,model_channel,444,363,81,0.1824324324
+1,BNP,Cardiac biomarkers,model_channel,444,128,316,0.7117117117
+2,CRP,Inflammation / coagulation,model_channel,444,208,236,0.5315315315
+3,D-二聚体,Inflammation / coagulation,model_channel,444,401,43,0.0968468468
+4,IL-6,Inflammation / coagulation,model_channel,444,71,373,0.8400900901
+5,NLR(中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,444,287,157,0.3536036036
+6,NLR（中性粒细胞/淋巴细胞）,Inflammation / coagulation,model_channel,444,69,375,0.8445945946
+7,中性粒细胞,Inflammation / coagulation,model_channel,444,425,19,0.0427927928
+8,事件,Other clinical context,model_channel,444,1,443,0.9977477477
+9,低密度脂蛋白胆固醇,Lipids / glucose,model_channel,444,387,57,0.1283783784
+10,促甲状腺激素,Thyroid biomarkers,model_channel,444,154,290,0.6531531532
+11,是否新发心脑血管疾病,Other clinical context,model_channel,444,137,307,0.6914414414
+12,检查项目,Other clinical context,model_channel,444,206,238,0.5360360360
+13,淋巴细胞,Inflammation / coagulation,model_channel,444,425,19,0.0427927928
+14,游离三碘甲状腺原氨酸,Thyroid biomarkers,model_channel,444,153,291,0.6554054054
+15,游离甲状腺素,Thyroid biomarkers,model_channel,444,153,291,0.6554054054
+16,甘油三酯,Lipids / glucose,model_channel,444,387,57,0.1283783784
+17,神经元特异性烯醇化酶,Tumor biomarkers,model_channel,444,351,93,0.2094594595
+18,细胞角蛋白19片段,Tumor biomarkers,model_channel,444,318,126,0.2837837838
+19,肌酐,Renal function,model_channel,444,415,29,0.0653153153
+20,肾小球滤过率,Renal function,model_channel,444,161,283,0.6373873874
+21,胃泌素释放肽前体,Tumor biomarkers,model_channel,444,305,139,0.3130630631
+22,胆固醇,Lipids / glucose,model_channel,444,372,72,0.1621621622
+23,脂蛋白a,Lipids / glucose,model_channel,444,380,64,0.1441441441
+24,葡萄糖,Lipids / glucose,model_channel,444,401,43,0.0968468468
+25,血压,Other clinical context,model_channel,444,376,68,0.1531531532
+26,血小板,Inflammation / coagulation,model_channel,444,427,17,0.0382882883
+27,降钙素原,Inflammation / coagulation,model_channel,444,110,334,0.7522522523
+28,高密度脂蛋白胆固醇,Lipids / glucose,model_channel,444,386,58,0.1306306306
+29,高敏肌钙蛋白T,Cardiac biomarkers,model_channel,444,108,336,0.7567567568
+30,鳞状细胞癌相关抗原,Tumor biomarkers,model_channel,444,346,98,0.2207207207
+,NLR combined,Inflammation / coagulation,derived_summary,444,356,88,0.1981981982

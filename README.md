@@ -7,12 +7,40 @@ This repository contains the public source code for KG-LatentNet, including
 model definitions, data preprocessing utilities, training/evaluation scripts,
 baseline adapters, and paper-result generation scripts.
 
+## Final Model
+
+The final delayed-duration KG-LatentNet implementation is in
+[`final_model/`](final_model/). It accepts 47 static variables, 31 longitudinal
+channels, seven treatment channels, and a 468-column tabular feature matrix.
+The imaging inputs are baseline TBR and 10 additional baseline imaging
+covariates. The release includes input dictionaries, the frozen knowledge
+prior matrices and a synthetic training and inference example.
+
+```bash
+python -m pip install -r final_model/requirements.txt
+python final_model/demo.py
+```
+
+The [final model README](final_model/README.md) describes prepared input
+arrays and the training and prediction APIs. The repository's original
+scripts below describe the historical experimental workflow.
+
+## Data Missingness
+
+[`data_statistics/`](data_statistics/) provides aggregate missingness for
+the 10 retained baseline imaging covariates and 31 longitudinal channels
+in the 444-patient study cohort. It includes patient-level rates overall,
+by recorded follow-up stratum, and by actual PET interval, plus
+visit-level rates across 3,449 active visits. The
+[data statistics README](data_statistics/README.md) defines each denominator
+and explains the supplementary combined NLR row.
+
 ## Data Availability
 
 The patient-level cohort used in the study is not included in this public
 repository because it contains non-public clinical data. The repository is
-configured to keep raw data, processed folds, checkpoints, prediction files,
-logs, and result tables out of version control.
+configured to keep raw data, processed folds, checkpoints, patient-level
+prediction files, logs, and local experiment outputs out of version control.
 
 To run the pipeline, place an authorized local copy of a de-identified dataset
 under `data/raw/` and update:
@@ -33,6 +61,8 @@ to the local data dictionary before preprocessing.
 
 ```text
 configs/   Example configuration files
+data_statistics/  Aggregate patient- and visit-level missingness
+final_model/      Final training and prediction implementation
 scripts/   End-to-end training, evaluation, and paper-result scripts
 src/       KG-LatentNet model, preprocessing, baselines, and training modules
 ```
@@ -133,7 +163,8 @@ fold files remain local and are not tracked.
 - Do not commit patient-level prediction CSVs.
 - Do not commit checkpoints, logs, or intermediate experiment outputs.
 - Before pushing, run `git status --short` and verify only source/config/docs
-  files are staged.
+  files, public knowledge priors, model schemas and aggregate missingness
+  tables are staged.
 
 ## License
 

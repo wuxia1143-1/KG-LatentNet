@@ -3,7 +3,9 @@
 The patient-level dataset used for the KG-LatentNet experiments is not public
 and is not included in this repository.
 
-This repository contains source code only. It excludes:
+The public files include source code, model input dictionaries, fixed
+knowledge-prior matrices, and [aggregate missingness tables](data_statistics/).
+The private research artifacts include:
 
 - raw clinical workbooks;
 - processed feature matrices and fold files;
