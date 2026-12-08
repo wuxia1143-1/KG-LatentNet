@@ -42,6 +42,11 @@ configs/local_endpoint_month_overrides.csv
 !/data_statistics/longitudinal_missingness_by_actual_interval.csv
 !/data_statistics/visit_level_missingness.csv
 
+# Public aggregate experiment and complete variable missingness summaries
+!/experiment_summary/*.csv
+!/data_statistics/all_static_and_longitudinal_missingness.csv
+!/data_statistics/all_longitudinal_calendar_missingness.csv
+
 # Archives and large external code drops
 *.zip
 *.tar

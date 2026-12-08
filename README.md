@@ -35,6 +35,13 @@ visit-level rates across 3,449 active visits. The
 [data statistics README](data_statistics/README.md) defines each denominator
 and explains the supplementary combined NLR row.
 
+## Experiment summaries
+
+[`experiment_summary/`](experiment_summary/) contains aggregate study results,
+including the extended prediction comparison, ablation, subgroup, temporal
+validation, sensitivity and learning-curve tables. The folder README records
+versions and interpretation boundaries.
+
 ## Data Availability
 
 The patient-level cohort used in the study is not included in this public
@@ -67,7 +74,7 @@ scripts/   End-to-end training, evaluation, and paper-result scripts
 src/       KG-LatentNet model, preprocessing, baselines, and training modules
 ```
 
-Generated artifacts are intentionally excluded:
+Patient-level and other non-public generated artifacts are excluded; aggregate summaries in `experiment_summary/` and `data_statistics/` are explicitly tracked:
 
 ```text
 data/

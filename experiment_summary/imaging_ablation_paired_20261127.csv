@@ -1,0 +1,10 @@
+model_a,model_b,metric,delta,ci_low,ci_high,p_raw,permutations,n_patients,estimand,ci_method,p_holm_6
+all_missing,full,MAE,0.0,-2.7755575615628914e-17,2.7755575615628914e-17,1.0,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,1.0
+all_missing,full,RMSE,0.0,-5.551115123125783e-17,5.551115123125783e-17,1.0,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,1.0
+all_missing,full,R2,1.1102230246251565e-16,-2.220446049250313e-16,2.220446049250313e-16,1.0,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,
+missing_gt70,full,MAE,0.0010452216022295846,-0.0006592015278056133,0.0027812215608622216,0.24532975467024534,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,0.9813190186809814
+missing_gt70,full,RMSE,4.211112813196083e-05,-0.0014231460382056749,0.001680163778632809,0.957946042053958,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,1.0
+missing_gt70,full,R2,-0.00021662612796036207,-0.009480347536117734,0.007130268244273112,0.957946042053958,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,
+baseline_tbr_only,full,MAE,0.009091642327870408,0.0037202263104156898,0.015263574313555912,0.000664999335000665,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,0.003324996675003325
+baseline_tbr_only,full,RMSE,0.014497314402476424,0.005272543119438852,0.02678062599317808,0.000248999751000249,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,0.001493998506001494
+baseline_tbr_only,full,R2,-0.07620012089254369,-0.15564639074419354,-0.026931287160285786,0.000248999751000249,1000000,444,"Imaging ablation minus full, one composite prediction per patient",20000 within-fold patient bootstrap,

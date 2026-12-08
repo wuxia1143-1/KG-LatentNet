@@ -1,0 +1,25 @@
+window,group,percent
+6,Baseline TBR,0.5375812471499228
+12,Baseline TBR,0.9882307903222809
+18,Baseline TBR,0.8570805464134438
+24,Baseline TBR,1.211826327244788
+6,Other baseline imaging,15.548990382925465
+12,Other baseline imaging,14.740120764615835
+18,Other baseline imaging,12.622616003528202
+24,Other baseline imaging,63.667168047430614
+6,Static clinical context,6.454289735947903
+12,Static clinical context,7.694889223610432
+18,Static clinical context,11.486060317373294
+24,Static clinical context,8.91076429363686
+6,Static lab panel,11.80803757111512
+12,Static lab panel,11.034203755016138
+18,Static lab panel,12.431931300425735
+24,Static lab panel,2.6075102889195687
+6,Longitudinal clinical,46.50035954529946
+12,Longitudinal clinical,52.542630583322115
+18,Longitudinal clinical,41.38881275044899
+24,Longitudinal clinical,19.998537060698336
+6,Treatment events,19.15074151756213
+12,Treatment events,12.999924883113213
+18,Treatment events,21.21349908181035
+24,Treatment events,3.604193982069839

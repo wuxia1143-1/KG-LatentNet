@@ -73,3 +73,11 @@ zero-based indices. The supplementary `derived_summary` row called
 counts, either source channel qualifies a patient as observed. For visit
 counts, either source channel qualifies a visit as observed. This row is
 provided for reporting. The model receives the two original channels.
+
+## Complete variable-level summaries
+
+[Static and longitudinal missingness](all_static_and_longitudinal_missingness.csv) contains the original 49 static fields and 31 longitudinal channels for the whole cohort and each recorded follow-up group (400 rows). The 49 static fields include two completely unobserved imaging fields that were excluded from the final model. A separate baseline TBR input is not included in these 49 fields; it is observed for all 444 patients. Static BMI and the longitudinal BMI channel have different sources and denominators and must not be conflated.
+
+[Longitudinal calendar intervals](all_longitudinal_calendar_missingness.csv) gives channel-level summaries by actual interval, including the pre-or-baseline interval. The table itself records the eligibility definition. Counts and fractions summarize patients or active records, not imputed observations. Percentages are 100 times the fractions.
+
+The seven treatment inputs are event indicators, and the available summary has no separate treatment-observation mask or verified missingness denominator. An absent recorded event cannot be assumed to be a missing value or an observed negative. Consequently no numerical treatment-channel missingness rate is reported. Baseline TBR is a separate completely observed input as noted above.

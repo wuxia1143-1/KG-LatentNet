@@ -1,0 +1,10 @@
+model_a,model_b,metric,delta,ci_low,ci_high,p_raw,permutations,n_patients,estimand,ci_method,p_holm_6
+full,random_forest,MAE,-0.02249285713187954,-0.037633850199811004,-0.007641824801956807,0.0042149789251053746,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.025289873550632246
+full,random_forest,RMSE,-0.014948975173201318,-0.03290570097119127,-0.0018016119074894831,0.024754876225618873,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.09901950490247549
+full,random_forest,R2,0.08225305319606435,0.008277533348612684,0.2553345996530475,0.024754876225618873,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,
+full,xgboost,MAE,-0.02478157529535413,-0.043699358112402054,-0.006629433630609729,0.008959955200224,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.04479977600111999
+full,xgboost,RMSE,-0.013592319552781895,-0.03739828015711348,0.0038119541799387854,0.13325433372833137,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.3997630011849941
+full,xgboost,R2,0.07463006790931803,-0.01710165379851154,0.28884741758045923,0.13325433372833137,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,
+full,clinical_selected24,MAE,-0.0019678667878137712,-0.007564108919276042,0.003757800835670692,0.49905750471247645,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.9981150094249529
+full,clinical_selected24,RMSE,0.00016341607742387243,-0.005378629332400931,0.004406710092627929,0.9480752596237019,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,0.9981150094249529
+full,clinical_selected24,R2,-0.0008779532889593433,-0.02442291776065382,0.035442567803038665,0.9480752596237019,200000,89,KG minus comparator; temporal-test ensemble performance,20000 within-fold patient bootstrap,
