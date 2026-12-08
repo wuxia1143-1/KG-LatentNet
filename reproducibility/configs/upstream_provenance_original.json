@@ -1,0 +1,44 @@
+[
+  {
+    "model": "HyperIMTS",
+    "commit": "2309da3c115b9c86b19ed8bb12f32f9dd5f73548",
+    "working_tree_status": "",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  },
+  {
+    "model": "DHGAS",
+    "commit": "",
+    "working_tree_status": "",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  },
+  {
+    "model": "TRANS",
+    "commit": "ab8b1788ca220e6dc1235b24d6339ff317dcd58f",
+    "working_tree_status": "?? layers/__pycache__/\n?? models/__pycache__/",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  },
+  {
+    "model": "TGNN4I",
+    "commit": "",
+    "working_tree_status": "",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  },
+  {
+    "model": "KEDGN",
+    "commit": "",
+    "working_tree_status": "",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  },
+  {
+    "model": "GraphCare",
+    "commit": "",
+    "working_tree_status": "",
+    "hash_time": "post-fit snapshot; upstream hashes were not part of initial KG source lock",
+    "note": "No upstream code was edited during this round; exact snapshot/hashes supplied rather than inventing a pre-fit upstream hash."
+  }
+]

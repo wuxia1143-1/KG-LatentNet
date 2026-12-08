@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "final_jbhi_robust_readout/code/run_paper_baselines.py": "9aba4048184e588d40a7b3fbc6260c5756aed14ff8fa350e8bfba48fdf418119",
+    "paper_revision/run_latest444_suite.py": "dcb28e92ccb248ff36bff10f573fb7e53f670481b793197a47b653fc8679c019",
+    "paper_revision/run_table_baseline.py": "0b64064cc9703c706246507e399b5775165795a1cdce0294d620c09a3937fbe5",
+    "paper_revision/endpoint_baselines.py": "5788b26d540a8692923e8aaa8875563a04940346c8b683a3b44561a13d75864c"
+  },
+  "hidden": 32,
+  "loss": "MAE",
+  "maximum_validation_epochs": 45,
+  "early_stopping_patience": 8,
+  "full_development_refit": true,
+  "models": [
+    "hyperimts",
+    "dhgas",
+    "trans",
+    "tgnn4i",
+    "kedgn",
+    "graphcare",
+    "grud"
+  ]
+}

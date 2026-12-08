@@ -1,0 +1,8 @@
+{
+  "selection": "All relative node-vector solutions passing the outcome-blind reliability rule; one eligible solution.",
+  "k": 2,
+  "description": "RMS magnitude of signed fused node state per phase, median and IQR within groups. The RMS is display-only.",
+  "observations": "Refit on >=4 active days, >=2 active days by 75%, and shorter/longer actual follow-up. Compare with K-means of phase-level active record counts alone.",
+  "clinical": "Same adjusted comparisons as the scalar partition. As a separate sensitivity, also adjust log1p(active observation days) except when active days is the outcome.",
+  "sha256": "019dab02da8e84c453c00a97b04d8881eab6bcc0e494fa53b2dc6f4f68d33c97"
+}

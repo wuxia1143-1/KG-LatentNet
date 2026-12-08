@@ -1,0 +1,13 @@
+# Selected versions from the archived analysis server.
+# Python 3.10.13, Linux x86_64. Runtime PyTorch build: 2.9.1+cu128.
+# This records the environment. For the runnable synthetic example use
+# final_model/requirements.txt and a PyTorch build supported by your platform.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.6.1
+torch==2.9.1
+xgboost==3.1.2
+filelock==3.20.1
+matplotlib==3.10.8
+joblib==1.5.3

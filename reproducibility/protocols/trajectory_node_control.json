@@ -1,0 +1,9 @@
+{
+  "model": "delayed_duration_mse_1.2__0.4",
+  "status": "locked_before_node_control",
+  "inputs": "Signed tanh(short) + tanh(delayed) vectors in the fixed 31-node basis, no fitted scalar projection.",
+  "scale": "Use raw common tanh units and flatten across query times and nodes. Average the three frozen model seeds before clustering.",
+  "analysis": "K-means K=2\u20135 on relative and preterminal queries, OOB Bootstrap and model-seed ARI as in the primary analysis. Compare fixed-time queries and same-K projected labels.",
+  "selection": "Separate representation sensitivity. Apply the same internal and longitudinal thresholds. If a preterminal candidate passes both, compare its eligible clinical groups as exploratory.",
+  "sha256": "e1e1b80258f01595b39cd4f3c8015c2c408bb9f62e6108056f1e052d7f551e5d"
+}

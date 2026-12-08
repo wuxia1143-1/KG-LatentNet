@@ -1,0 +1,12 @@
+{
+  "model": "delayed_duration_mse_1.2__0.4",
+  "patients": 444,
+  "original_folds": 5,
+  "score": "Shared train-only ridge projection (alpha .1) of the sum of tanh branch states against TBR minus hybrid anchor. Separate branch projections add to the total. No biomarker labels are used.",
+  "seed_stability": "Same held-out patient across three original seeds in each original fold.",
+  "composition_stability": "Train on three original folds and exclude each pair of original folds (ten fits \u00d7 three seeds). Each patient has four strictly held-out training compositions; seed-average within each before comparing.",
+  "chronology": "80th percentile of recorded baseline PET dates fixed by coverage. Training endpoints strictly before cutoff; test baselines at or after cutoff. No cases selected by errors.",
+  "random_prior": "Three already trained degree/size and signed-weight-preserving graph relabelings, each replayed with its own graph in the final readout.",
+  "trajectories": "Actual record days and endpoint for Fig. 4; four prespecified relative-time queries for exploratory clustering. Each prefix uses only dated inputs available by its query.",
+  "sha256": "9ae19d2471f28ca44fe8bbc6987b8469a84a8b6054b4443a888c1e622f08d8c2"
+}

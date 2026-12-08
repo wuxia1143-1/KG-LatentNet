@@ -1,0 +1,16 @@
+{
+  "frozen_model": "delayed_duration_mse_1.2__0.4",
+  "patients": 444,
+  "folds": 5,
+  "draws": 20000,
+  "seed": 20261110,
+  "archive_only": true,
+  "test_outcomes_used_for_matching_or_cutoff": false,
+  "matching": "Within original held-out fold, non-overlapping maximum-cardinality and minimum-distance pairs on baseline TBR, raw pure clinical anchor, and actual months. IQRs estimated on corresponding training fold. L-infinity calipers .50 primary and .25 sensitivity.",
+  "association": "Pair-difference correlation, residualizing remaining differences in all three matching covariates. Combined state and dynamic correction are the two Holm-corrected primary hypotheses. Short, delayed, and combined conditional on correction are a separate Holm-3 family. Raw matched associations shown descriptively for TBR and delta TBR.",
+  "high_change": "Strictly greater than training-fold 80th percentile of measured delta TBR, fixed before accessing OOF metrics. If any threshold is nonpositive, report continuous ranking only. No clinical cutoff is claimed.",
+  "ranking": "OOF predicted delta TBR minus training-fold threshold for pooled AUROC/AP. Top 10 percent uses ceil(0.10*n) within each fold, ties by stable dataset index. Enrichment equals PPV divided by held-out prevalence.",
+  "multiplicity": "Holm-4 for overall MAE/RMSE vs the two comparators; Holm-6 for AUROC/AP/PPV vs the two comparators. Enrichment and continuous ranking are descriptive. Outcome-defined residual subgroups are descriptive.",
+  "inference": "20,000 paired percentile Bootstrap samples within original folds, resampling matched pairs as two-patient clusters. Two-sided centered Bootstrap P values for predeclared contrasts.",
+  "sha256": "51ffe287bf06bd9242145cb7cfcd7010a1f5d65709ad894a786ea2ab3ae43262"
+}

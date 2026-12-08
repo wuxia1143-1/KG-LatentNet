@@ -44,6 +44,9 @@ configs/local_endpoint_month_overrides.csv
 
 # Public aggregate experiment and complete variable missingness summaries
 !/experiment_summary/*.csv
+!/reproducibility/configs/original_neural_selected_epochs.csv
+!/reproducibility/configs/expanded_neural_selected_epochs.csv
+!/reproducibility/archive_manifest.tsv
 !/data_statistics/all_static_and_longitudinal_missingness.csv
 !/data_statistics/all_longitudinal_calendar_missingness.csv
 

@@ -1,0 +1,511 @@
+{
+  "selection_scope": "Historical within-development validation using patient-level MAE, then locked for the final main comparison",
+  "candidate_libraries": {
+    "random_forest": [
+      {
+        "id": "rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest"
+      },
+      {
+        "id": "rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest"
+      },
+      {
+        "id": "rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest"
+      }
+    ],
+    "xgboost": [
+      {
+        "id": "xgb_depth2",
+        "n": 300,
+        "depth": 2,
+        "lr": 0.03,
+        "reg": 3.0,
+        "child": 1,
+        "kind": "xgboost"
+      },
+      {
+        "id": "xgb_depth1",
+        "n": 300,
+        "depth": 1,
+        "lr": 0.03,
+        "reg": 10.0,
+        "child": 1,
+        "kind": "xgboost"
+      },
+      {
+        "id": "xgb_depth3",
+        "n": 400,
+        "depth": 3,
+        "lr": 0.02,
+        "reg": 10.0,
+        "child": 5,
+        "kind": "xgboost"
+      }
+    ],
+    "clinical_selected24": [
+      {
+        "id": "baseline_tbr_only:rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "baseline_tbr_only"
+      },
+      {
+        "id": "baseline_tbr_only:rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "baseline_tbr_only"
+      },
+      {
+        "id": "baseline_tbr_only:rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest",
+        "feature_mode": "baseline_tbr_only"
+      },
+      {
+        "id": "static_clinical_only:rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "static_clinical_only"
+      },
+      {
+        "id": "static_clinical_only:rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "static_clinical_only"
+      },
+      {
+        "id": "static_clinical_only:rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest",
+        "feature_mode": "static_clinical_only"
+      },
+      {
+        "id": "clinical_treatment_history:rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "clinical_treatment_history"
+      },
+      {
+        "id": "clinical_treatment_history:rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "clinical_treatment_history"
+      },
+      {
+        "id": "clinical_treatment_history:rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest",
+        "feature_mode": "clinical_treatment_history"
+      },
+      {
+        "id": "clinical_imaging_baseline:rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "clinical_imaging_baseline"
+      },
+      {
+        "id": "clinical_imaging_baseline:rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "clinical_imaging_baseline"
+      },
+      {
+        "id": "clinical_imaging_baseline:rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest",
+        "feature_mode": "clinical_imaging_baseline"
+      },
+      {
+        "id": "strong_clinical_laboratory_baseline:rf_leaf2",
+        "leaf": 2,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "strong_clinical_laboratory_baseline:rf_leaf4",
+        "leaf": 4,
+        "features": "sqrt",
+        "kind": "forest",
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "strong_clinical_laboratory_baseline:rf_leaf8",
+        "leaf": 8,
+        "features": 0.7,
+        "kind": "forest",
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "ols_tbr",
+        "kind": "ols"
+      },
+      {
+        "id": "ridge_clinical_1.0",
+        "kind": "ridge",
+        "alpha": 1.0,
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "ridge_clinical_10.0",
+        "kind": "ridge",
+        "alpha": 10.0,
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "ridge_clinical_100.0",
+        "kind": "ridge",
+        "alpha": 100.0,
+        "feature_mode": "strong_clinical_laboratory_baseline"
+      },
+      {
+        "id": "nonlinear_tbr",
+        "kind": "kernel"
+      },
+      {
+        "id": "mae_kernel_0.0",
+        "kind": "mae_kernel",
+        "mse_weight": 0.0
+      },
+      {
+        "id": "mae_kernel_0.1",
+        "kind": "mae_kernel",
+        "mse_weight": 0.1
+      },
+      {
+        "id": "mae_kernel_0.5",
+        "kind": "mae_kernel",
+        "mse_weight": 0.5
+      },
+      {
+        "id": "median_linear_tbr",
+        "kind": "median"
+      }
+    ]
+  },
+  "selected_by_outer_fold": [
+    {
+      "outer": 0,
+      "settings": {
+        "random_forest": {
+          "id": "rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest"
+        },
+        "xgboost": {
+          "id": "xgb_depth1",
+          "n": 300,
+          "depth": 1,
+          "lr": 0.03,
+          "reg": 10.0,
+          "child": 1,
+          "kind": "xgboost"
+        },
+        "clinical_selected24": {
+          "id": "mae_kernel_0.1",
+          "kind": "mae_kernel",
+          "mse_weight": 0.1
+        },
+        "RF_TBR": {
+          "id": "baseline_tbr_only:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "baseline_tbr_only"
+        },
+        "RF_Clinical": {
+          "id": "static_clinical_only:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "static_clinical_only"
+        },
+        "RF_Clinical_Treatment": {
+          "id": "clinical_treatment_history:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_treatment_history"
+        },
+        "RF_TBR_Clinical_Treatment": {
+          "id": "clinical_imaging_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "clinical_imaging_baseline"
+        },
+        "RF_All_Clinical": {
+          "id": "strong_clinical_laboratory_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "strong_clinical_laboratory_baseline"
+        }
+      },
+      "selection_scope": "historical current-input INNER results only; no outer predictions used"
+    },
+    {
+      "outer": 1,
+      "settings": {
+        "random_forest": {
+          "id": "rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest"
+        },
+        "xgboost": {
+          "id": "xgb_depth1",
+          "n": 300,
+          "depth": 1,
+          "lr": 0.03,
+          "reg": 10.0,
+          "child": 1,
+          "kind": "xgboost"
+        },
+        "clinical_selected24": {
+          "id": "mae_kernel_0.1",
+          "kind": "mae_kernel",
+          "mse_weight": 0.1
+        },
+        "RF_TBR": {
+          "id": "baseline_tbr_only:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "baseline_tbr_only"
+        },
+        "RF_Clinical": {
+          "id": "static_clinical_only:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "static_clinical_only"
+        },
+        "RF_Clinical_Treatment": {
+          "id": "clinical_treatment_history:rf_leaf2",
+          "leaf": 2,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_treatment_history"
+        },
+        "RF_TBR_Clinical_Treatment": {
+          "id": "clinical_imaging_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "clinical_imaging_baseline"
+        },
+        "RF_All_Clinical": {
+          "id": "strong_clinical_laboratory_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "strong_clinical_laboratory_baseline"
+        }
+      },
+      "selection_scope": "historical current-input INNER results only; no outer predictions used"
+    },
+    {
+      "outer": 2,
+      "settings": {
+        "random_forest": {
+          "id": "rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest"
+        },
+        "xgboost": {
+          "id": "xgb_depth3",
+          "n": 400,
+          "depth": 3,
+          "lr": 0.02,
+          "reg": 10.0,
+          "child": 5,
+          "kind": "xgboost"
+        },
+        "clinical_selected24": {
+          "id": "mae_kernel_0.0",
+          "kind": "mae_kernel",
+          "mse_weight": 0.0
+        },
+        "RF_TBR": {
+          "id": "baseline_tbr_only:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "baseline_tbr_only"
+        },
+        "RF_Clinical": {
+          "id": "static_clinical_only:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "static_clinical_only"
+        },
+        "RF_Clinical_Treatment": {
+          "id": "clinical_treatment_history:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_treatment_history"
+        },
+        "RF_TBR_Clinical_Treatment": {
+          "id": "clinical_imaging_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "clinical_imaging_baseline"
+        },
+        "RF_All_Clinical": {
+          "id": "strong_clinical_laboratory_baseline:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "strong_clinical_laboratory_baseline"
+        }
+      },
+      "selection_scope": "historical current-input INNER results only; no outer predictions used"
+    },
+    {
+      "outer": 3,
+      "settings": {
+        "random_forest": {
+          "id": "rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest"
+        },
+        "xgboost": {
+          "id": "xgb_depth1",
+          "n": 300,
+          "depth": 1,
+          "lr": 0.03,
+          "reg": 10.0,
+          "child": 1,
+          "kind": "xgboost"
+        },
+        "clinical_selected24": {
+          "id": "median_linear_tbr",
+          "kind": "median"
+        },
+        "RF_TBR": {
+          "id": "baseline_tbr_only:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "baseline_tbr_only"
+        },
+        "RF_Clinical": {
+          "id": "static_clinical_only:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "static_clinical_only"
+        },
+        "RF_Clinical_Treatment": {
+          "id": "clinical_treatment_history:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_treatment_history"
+        },
+        "RF_TBR_Clinical_Treatment": {
+          "id": "clinical_imaging_baseline:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_imaging_baseline"
+        },
+        "RF_All_Clinical": {
+          "id": "strong_clinical_laboratory_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "strong_clinical_laboratory_baseline"
+        }
+      },
+      "selection_scope": "historical current-input INNER results only; no outer predictions used"
+    },
+    {
+      "outer": 4,
+      "settings": {
+        "random_forest": {
+          "id": "rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest"
+        },
+        "xgboost": {
+          "id": "xgb_depth1",
+          "n": 300,
+          "depth": 1,
+          "lr": 0.03,
+          "reg": 10.0,
+          "child": 1,
+          "kind": "xgboost"
+        },
+        "clinical_selected24": {
+          "id": "median_linear_tbr",
+          "kind": "median"
+        },
+        "RF_TBR": {
+          "id": "baseline_tbr_only:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "baseline_tbr_only"
+        },
+        "RF_Clinical": {
+          "id": "static_clinical_only:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "static_clinical_only"
+        },
+        "RF_Clinical_Treatment": {
+          "id": "clinical_treatment_history:rf_leaf4",
+          "leaf": 4,
+          "features": "sqrt",
+          "kind": "forest",
+          "feature_mode": "clinical_treatment_history"
+        },
+        "RF_TBR_Clinical_Treatment": {
+          "id": "clinical_imaging_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "clinical_imaging_baseline"
+        },
+        "RF_All_Clinical": {
+          "id": "strong_clinical_laboratory_baseline:rf_leaf8",
+          "leaf": 8,
+          "features": 0.7,
+          "kind": "forest",
+          "feature_mode": "strong_clinical_laboratory_baseline"
+        }
+      },
+      "selection_scope": "historical current-input INNER results only; no outer predictions used"
+    }
+  ]
+}

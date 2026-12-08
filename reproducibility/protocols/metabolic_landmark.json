@@ -1,0 +1,30 @@
+{
+  "model": "delayed_duration_mse_1.2__0.4 frozen architecture and encoder training recipe; new target-specific day90 refits",
+  "cohort": 444,
+  "markers": [
+    "LDL primary",
+    "TG secondary",
+    "TC supplementary, separately blinded"
+  ],
+  "landmark_days": 90,
+  "future_window_days": [
+    1,
+    90
+  ],
+  "reference": "Last dated positive value from baseline PET minus90 days through landmark minus1 day; first future measurement, same-day conflicts excluded",
+  "unit_and_sampling": "User confirmed longitudinal units identical to baseline and all measurement conditions identical. Absolute metrics in original baseline concentration units; literal mmol/L not independently encoded in processed labels, no conversion.",
+  "outcome": "Future continuous value and relative change; 20% relative increase is exploratory operational outcome, not incident dyslipidemia or validated clinical event.",
+  "inputs": "ALL training/test histories strictly before day90; static labs unknown or dated on/after cutoff masked. Own target static/dynamic/aux and named derived anchor columns masked. Future PET duration/window replaced with constant day90 horizon, actual future sampling interval NOT a predictor.",
+  "representation": "Three model seeds, original outer patient folds; train KG on all valid landmark training patients, regardless of future lipid availability; original 40 auxiliary +24 alignment epochs. TBR labels only training targets; no future clinical measurement is an input. 2 shared-direction short/delayed scores, projection ridge .1 trained on outer-training TBR residuals.",
+  "predictions": "Persistence; clinical ridge; same clinical ridge+2 KG scores. Both future level and relative change fitted separately. Fixed standardized Ridge alpha=1, no tuning on tests, no feature screening. Median imputation with missing indicators and scaling fit only secondary training patients.",
+  "clinical": "Reference lipid, age, BMI, known reference-to-landmark interval, five cancer treatment categories, generic medication record, prelandmark statin text mention/uncertainty. Target lipid permitted ONLY in clinical comparator inputs, never KG inputs.",
+  "timing": "Actual future sampling interval used only as a posthoc adjustment covariate, never in prediction. No interpolation or assumed treatment absence.",
+  "effects": "OLS of relative change on outer-held-out KG short/delayed score, clinical covariates, actual sampling interval and fold; fold-stratified patient bootstrap conditional on OOF models. Not causal; pooled descriptive cross-fit association, no coefficient selection.",
+  "statistics": "20000 within-original-fold paired patient bootstraps; percentile CI and centered-bootstrap P; Holm12 primary incremental comparisons (3 markers x 2 outcomes x 2 errors), also report primary LDL family4. Holm6 for 3 markers x 2 state coefficients. R2 descriptive. Binary logistic fixed C=1, exploratory AUC/Brier and OOF risk from both models; no threshold tuning.",
+  "medication": "Literal timestamped source-text mentions from existing audited context, not adjudicated adherence, dose, start/stop or absence of treatment; only prelandmark records.",
+  "scope": "Retrospective internal cross-fit evaluation, historically developed on this cohort; no external-validation or event-risk claim.",
+  "source_sha256": {
+    "run.py": "7c5f1fbf9d699fa695ac12c92e61f0d130d835000ea1514c47501426ecb4a62c"
+  },
+  "medication_context_sha256": "aac411d6823e81aa4c202d21d1ea18bc1c333e26ed78bee099c5300965f42089"
+}

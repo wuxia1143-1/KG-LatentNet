@@ -1,0 +1,20 @@
+{
+  "model": "delayed_duration_mse_1.2__0.4",
+  "folds": 5,
+  "model_seed_bases": [
+    20261030,
+    20261130,
+    20261230
+  ],
+  "graph_draws": 3,
+  "graph_seeds": [
+    202611110,
+    202611111,
+    202611112
+  ],
+  "permutation": "Independently permute signed nonzero weights within each matrix; zero support, node labels and diagonal remain fixed. Same graph per draw across folds and model seeds.",
+  "scope": "Tests clinical placement of signed strengths conditional on the original edge support; does not test clinical choice of topology. Existing node-relabel controls address a different null.",
+  "refitting": "Retrain auxiliary and endpoint stages from scratch for each graph, fold and seed with original budgets; same training-only readout selection and final frozen readout recipe. No retuning to control results.",
+  "inference": "20000 paired patient bootstraps within original fold; 200000 patient-swap permutations; Holm6 across 3 draws x MAE/RMSE. R2 descriptive. All draws reported.",
+  "sha256": "570ccdb0a717afd871c0d41e665457086d7c9a27f44bbbc9352fbea31e32d636"
+}

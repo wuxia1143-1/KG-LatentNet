@@ -1,0 +1,15 @@
+{
+  "frozen_model": "delayed_duration_mse_1.2__0.4",
+  "original_phase_days": "Rounded elapsed days from baseline PET to observed endpoint at 25/50/75/100 percent.",
+  "actual_queries": "Strict-endpoint removes all endpoint-day dynamic records and static lab panel. Fixed baseline days 30/60/90/120 require follow-up >=120 d and >=2 active days by day 120. Endpoint-aligned days -90/-60/-30/0 require follow-up >=90 d.",
+  "models": "Three archived OOF models per fold; their original train-fold projection and preprocessing. No fitting of KG or readout.",
+  "algorithms": "K-means, Ward hierarchical, Euclidean k-medoids. K=2,3,4,5. Primary raw phase vectors and preterminal-only vectors.",
+  "cluster_bootstrap": "200 refits. OOB adjusted Rand and best-match Jaccard by reference cluster; Ward uses nearest centroid for new patients.",
+  "stability_gate": "All groups >=10; median OOB ARI >=.70; minimum cluster median OOB Jaccard >=.60; median between-model-seed ARI >=.65; preterminal or absolute-time replication tested against ARI .50. These are prespecified descriptive criteria.",
+  "sensitivities": "End score alone, omit 100%, exclude endpoint-day inputs, fixed days after baseline, fixed days before endpoint, winsorized per phase (1st/99th percentile), mean-centered within patient, >=4 active days, and follow-up <=12 vs >12 months. Compare on same patients.",
+  "clinical": "Compare sufficiently large clusters of the original four-cluster reference and the best preterminal candidate if it meets internal stability, irrespective of clinical outcomes. Conditional observational associations. No phenotype naming.",
+  "outcome_eligibility": "At least 10 with observed outcome and at least 50 percent coverage in each compared cluster. Smaller groups or sparse marker groups are coverage only. Holm across all eligible adjusted comparisons within each partition.",
+  "artifact_sha256": {
+    "extract.py": "aeac69b3d4240f8f5c343e4e14e0c95c179a1ef44093ef25341f7a514e07c781"
+  }
+}

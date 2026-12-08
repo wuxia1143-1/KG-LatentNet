@@ -1,0 +1,8 @@
+{
+  "cutoff": "2023-07-11",
+  "known_baselines": 442,
+  "n_train": 280,
+  "n_test": 89,
+  "overlapping_intervals_excluded": 73,
+  "settings": "Frozen fold-0 comparator recipes"
+}

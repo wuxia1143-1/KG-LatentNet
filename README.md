@@ -42,6 +42,14 @@ including the extended prediction comparison, ablation, subgroup, temporal
 validation, sensitivity and learning-curve tables. The folder README records
 versions and interpretation boundaries.
 
+## Reproducibility
+
+The [reproducibility guide](reproducibility/README.md) gives the final model's
+hyperparameters, seeds, fixed training budgets, comparator early stopping,
+exact selected epochs, statistical protocols and archived implementation
+references. It distinguishes the final study settings from the historical
+example configurations under `configs/`.
+
 ## Data Availability
 
 The patient-level cohort used in the study is not included in this public
@@ -70,6 +78,7 @@ to the local data dictionary before preprocessing.
 configs/   Example configuration files
 data_statistics/  Aggregate patient- and visit-level missingness
 final_model/      Final training and prediction implementation
+reproducibility/  Final study settings, protocols and archived scripts
 scripts/   End-to-end training, evaluation, and paper-result scripts
 src/       KG-LatentNet model, preprocessing, baselines, and training modules
 ```
