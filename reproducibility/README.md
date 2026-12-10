@@ -59,11 +59,4 @@ The original RF, XGBoost and clinical candidate libraries, selection scope and a
 
 ## Environment and entry points
 
-The archived Linux training environment used Python 3.10.13, PyTorch 2.9.1+cu128 and CUDA 12.8. [Recorded package versions](configs/analysis_package_versions.txt) describe the analysis environment. CUDA compatibility and the pinned upstream sources/assets in each comparator's adapter are required for the archived CUDA experiments. Cross-device and cross-version runs can differ numerically.
-
-```bash
-python -m pip install -r final_model/requirements.txt
-python final_model/demo.py
-```
-
-For authorized research inputs, follow the final model input contract and call `fit_model` once per outer training fold with its original fold index, followed by `predict_tbr` on that fold's held-out patients. A replay of the archived studies also needs their private data adapter, split files and intermediate artifacts. The archive is provided to inspect exact methods, seeds, configurations and analyses. [Archived code notes](archive/README.md).
+The [run instructions](RUN.md) give the exact commands for the public CPU example, the input and split requirements for an authorized cohort, and the steps for replaying and checking the published tables. The [configuration record](configs/reproduction.json) identifies the tested code, model and statistical settings, and supporting configuration files.

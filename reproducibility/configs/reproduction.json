@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "public_example": {
+    "code_revision": "8292a692720361ec304ca94d3195c8329febf4bb",
+    "entry_point": "final_model/demo.py",
+    "requirements": "final_model/requirements.txt",
+    "device": "cpu",
+    "torch_threads": 1,
+    "synthetic_data_seed": 835,
+    "training_rows": 48,
+    "query_rows": 12,
+    "fold_index": 0,
+    "ensemble_seeds": [20261030, 20261130, 20261230],
+    "max_absolute_batch_singleton_difference": 0.00005,
+    "verified_run": {
+      "source": "Independent export of the tracked files at code_revision",
+      "platform": "Windows x86_64",
+      "python": "3.12.3",
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "scikit_learn": "1.6.1",
+      "pytorch": "2.7.1+cpu",
+      "maximum_observed_absolute_batch_singleton_difference": 4.23e-9
+    }
+  },
+  "locked_study": {
+    "cohort_size": 444,
+    "target": "Observed follow-up thoracic-aorta TBR",
+    "outer_fold_indices": [0, 1, 2, 3, 4],
+    "split_unit": "patient",
+    "outer_partitions": "Use the original eligible cohort, the original patient memberships and the archived order within each fold.",
+    "input_contract": "final_model/README.md",
+    "input_dictionary": "final_model/kg_latentnet/assets/input_feature_dictionary.csv",
+    "tabular_dictionary": "final_model/kg_latentnet/assets/classical_tabular_dictionary.csv",
+    "prior_matrices": "final_model/kg_latentnet/assets/deployed_prior_matrices.npz",
+    "kg_latentnet": {
+      "method_id": "delayed_duration_mse_1.2__0.4",
+      "seed_rule": "seed_base + zero_based_fold",
+      "seed_bases": [20261030, 20261130, 20261230],
+      "batch": "full outer-training batch",
+      "optimizer": "AdamW",
+      "auxiliary_pretraining": {"epochs": 40, "learning_rate": 0.01, "weight_decay": 0.01},
+      "endpoint_alignment": {"epochs": 24, "learning_rate": 0.002, "weight_decay": 0.01},
+      "gradient_norm_cap": 1,
+      "reference_readout_penalty_candidates": [null, 0.01, 0.1, 1, 10, 100],
+      "output_clipping_training_quantiles": [0.005, 0.995],
+      "published_encoder": "Use the original three encoder checkpoints for each outer fold when replaying the published fits."
+    },
+    "comparators": {
+      "classical_candidate_and_selected_settings": "reproducibility/configs/classical_baselines.json",
+      "original_neural_selected_epochs": "reproducibility/configs/original_neural_selected_epochs.csv",
+      "added_neural_selected_epochs": "reproducibility/configs/expanded_neural_selected_epochs.csv",
+      "original_upstream_provenance": "reproducibility/configs/upstream_provenance_original.json",
+      "added_upstream_provenance": "experiment_summary/prediction_performance_extended_20261202.md",
+      "aggregation": "Average each patient's predictions over model repeats before calculating pooled metrics."
+    },
+    "evaluation": {
+      "unit": "one composite out-of-fold prediction per patient and model",
+      "metrics": ["MAE", "RMSE", "R2"],
+      "bootstrap": {"draws": 20000, "seed": 202611031, "strata": "outer fold", "percentiles": [0.025, 0.975]},
+      "paired_comparisons": [
+        {"family": "Primary classical comparators", "draws": 1000000, "seed": 202611032, "holm_mae_rmse_tests": 6},
+        {"family": "Original neural comparators", "draws": 200000, "seed": 202611033, "holm_mae_rmse_tests": 14},
+        {"family": "Added neural comparators", "draws": 200000, "seed": 202611033, "holm_mae_rmse_tests": 6}
+      ],
+      "primary_table": "experiment_summary/primary_performance.csv",
+      "extended_table": "experiment_summary/prediction_performance_extended_20261202.csv"
+    },
+    "archived_analysis_environment": {
+      "platform": "Linux x86_64",
+      "python": "3.10.13",
+      "pytorch": "2.9.1+cu128",
+      "cuda": "12.8",
+      "package_record": "reproducibility/configs/analysis_package_versions.txt"
+    }
+  }
+}

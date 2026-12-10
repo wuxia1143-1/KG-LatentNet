@@ -44,6 +44,9 @@ versions and interpretation boundaries.
 
 ## Reproducibility
 
+Start with the [clean-checkout and study replay instructions](reproducibility/RUN.md)
+and the corresponding [configuration record](reproducibility/configs/reproduction.json).
+
 The [reproducibility guide](reproducibility/README.md) gives the final model's
 hyperparameters, seeds, fixed training budgets, comparator early stopping,
 exact selected epochs, statistical protocols and archived implementation
