@@ -55,14 +55,16 @@ The denominator includes patients with a known baseline date whose
 assessment falls after the bin's lower bound, including partial coverage.
 Each patient is observed for a channel if it was recorded at least once
 within that bin and through assessment. A patient may contribute to more
-than one bin. The 442 patients with known baseline dates provide the
-eligible population.
+than one bin. All 444 patients have verified paired dates. These bins describe
+opportunities to observe a channel during follow-up. Table X assigns each
+patient to at most one group by the final PET interval. Its four subgroup
+counts therefore have different denominators.
 
 | Elapsed months from baseline PET | Eligible patients |
 | --- | ---: |
-| (3, 9] | 439 |
-| (9, 15] | 264 |
-| (15, 21] | 139 |
+| (3, 9] | 441 |
+| (9, 15] | 266 |
+| (15, 21] | 140 |
 | (21, 27] | 66 |
 
 ## NLR combined

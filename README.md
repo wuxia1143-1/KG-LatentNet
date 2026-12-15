@@ -35,12 +35,25 @@ visit-level rates across 3,449 active visits. The
 [data statistics README](data_statistics/README.md) defines each denominator
 and explains the supplementary combined NLR row.
 
-## Experiment summaries
+## Results for the 13-page JBHI revision
 
-[`experiment_summary/`](experiment_summary/) contains aggregate study results,
-including the extended prediction comparison, ablation, subgroup, temporal
-validation, sensitivity and learning-curve tables. The folder README records
-versions and interpretation boundaries.
+The [results index](experiment_summary/README.md) maps Tables V–XII and
+Figures 4–6 to full-precision aggregate files. The primary five-fold
+analysis retained the locked models and out-of-fold predictions for all
+444 patients. KG-LatentNet achieved MAE 0.2117, RMSE 0.3319 and R² 0.1463.
+
+After two baseline PET/CT dates were verified, all 444 patients had
+paired dates. Median follow-up was 11.30 months (IQR 6.63–17.81).
+
+| Analysis | Patients | Main finding |
+| --- | --- | --- |
+| [Actual PET intervals, Table X](experiment_summary/subgroup_performance_20261215.csv) | 197, 119, 73 and 51 in the four intervals | Paired MAE intervals favored KG-LatentNet over RF and the Clinical Selector in the two shorter intervals. Both longer intervals included zero. |
+| [Chronological holdout, Table XI](experiment_summary/temporal_validation.csv) | 282 development, 73 crossing the cutoff and excluded, 89 test | All four models were refitted. KG-LatentNet achieved MAE 0.2191, RMSE 0.3060 and R² 0.1962. Only the MAE comparison with RF passed Holm correction (P = 0.0419). |
+
+The [calendar and replay notes](reproducibility/RUN.md#which-calendar-to-use)
+distinguish frozen predictions from new fits. The
+[supplementary analyses](experiment_summary/README.md#supplementary-analyses)
+cover exact follow-up, lipid prediction, trajectory robustness and marker timing.
 
 ## Reproducibility
 
@@ -133,10 +146,11 @@ python scripts/supplement_best_model_missingness.py
 The paper-ready scripts read model outputs from local `results/` directories.
 Those outputs are not tracked in git.
 
-## 444-Patient Stratified Five-Fold Workflow
+## Historical 444-patient stratified five-fold workflow
 
-For the current patient-level protocol, endpoint follow-up windows are assigned
-from treatment-to-endpoint intervals as follows:
+The original workflow used the following recorded month groups. Keep the
+archived fold assignments when replaying the primary study. Table X groups
+patients separately by actual elapsed PET-to-PET time.
 
 - 6-month window: 3-9 months
 - 12-month window: 10-15 months
@@ -182,8 +196,8 @@ fold files remain local and are not tracked.
 - Do not commit patient-level prediction CSVs.
 - Do not commit checkpoints, logs, or intermediate experiment outputs.
 - Before pushing, run `git status --short` and verify only source/config/docs
-  files, public knowledge priors, model schemas and aggregate missingness
-  tables are staged.
+  files, public knowledge priors, model schemas and aggregate study results
+  are staged.
 
 ## License
 

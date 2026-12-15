@@ -1,0 +1,147 @@
+{
+  "model": "Delayed Readout-Enhanced KG-LatentNet",
+  "final_configuration": "delayed_duration_mse_1.2__0.4",
+  "patients": 444,
+  "original_folds": 5,
+  "seed_bases": [
+    20261030,
+    20261130,
+    20261230
+  ],
+  "fold_seed_rule": "seed base + fold",
+  "train": "Original 40 auxiliary epochs from scratch + 24 endpoint alignment epochs; final endpoint readouts and clinical/RF anchor refit.",
+  "landmark": "PET baseline +90 days; inputs strictly before day, marker outcomes strictly after day.",
+  "prior_marker": "Latest real dated measurement from 90 days before baseline PET through day before landmark.",
+  "followup": "First measured outcome in each window; available source coverage ends at endpoint TBR.",
+  "fallback": "Use (0,90] and (180,365] days if both have >=25 and >=10 overlap; otherwise use (0,90] and (90,365]. If fallback fails the same coverage floor, descriptive only.",
+  "association": "Log1p marker change; joint near/late regression with both scores and both score-by-window interactions, log prior marker, baseline TBR, actual pre/post interval by window, and available pre-landmark therapy indicators.",
+  "score": "Common ridge projection of tanh(short)+tanh(delayed) onto TBR residual in outer training; separate branch projections evaluated at landmark, each standardized by outer-train landmark scores before averaging 3 seeds.",
+  "statistics": "Fold-stratified paired patient bootstrap, 9999 draws; percentile CI; two-sided centered bootstrap P. Holm across 14 planned CRP/NLR terms, counting unavailable hypotheses as P=1.",
+  "outcomes_used_for_window_selection": false,
+  "valid_landmark": 442,
+  "markers": {
+    "CRP": {
+      "dated_patients": 238,
+      "dated_measurements": 479,
+      "patients_with_two_or_more_dates": 112,
+      "same_time_conflict_groups": 4,
+      "extra_conflicting_calendar_days": 0,
+      "window_candidates": {
+        "preferred": {
+          "near": 31,
+          "late": 16,
+          "both": 5,
+          "any_window": 42
+        },
+        "broader_late": {
+          "near": 31,
+          "late": 28,
+          "both": 10,
+          "any_window": 49
+        }
+      },
+      "selected": "broader_late",
+      "near_days": [
+        1,
+        90
+      ],
+      "late_days": [
+        91,
+        365
+      ],
+      "analysis": "association",
+      "adjusted_treatments": [
+        "tx_1",
+        "tx_2",
+        "tx_other"
+      ],
+      "pooled_treatments": [
+        "tx_0",
+        "tx_3",
+        "tx_4"
+      ]
+    },
+    "NLR": {
+      "dated_patients": 399,
+      "dated_measurements": 2259,
+      "patients_with_two_or_more_dates": 323,
+      "same_time_conflict_groups": 10,
+      "extra_conflicting_calendar_days": 0,
+      "window_candidates": {
+        "preferred": {
+          "near": 207,
+          "late": 126,
+          "both": 95,
+          "any_window": 238
+        },
+        "broader_late": {
+          "near": 207,
+          "late": 175,
+          "both": 132,
+          "any_window": 250
+        }
+      },
+      "selected": "preferred",
+      "near_days": [
+        1,
+        90
+      ],
+      "late_days": [
+        181,
+        365
+      ],
+      "analysis": "association",
+      "adjusted_treatments": [
+        "tx_0",
+        "tx_1",
+        "tx_2",
+        "tx_3",
+        "tx_4"
+      ],
+      "pooled_treatments": []
+    },
+    "IL6": {
+      "dated_patients": 76,
+      "dated_measurements": 137,
+      "patients_with_two_or_more_dates": 30,
+      "same_time_conflict_groups": 1,
+      "extra_conflicting_calendar_days": 0,
+      "window_candidates": {
+        "preferred": {
+          "near": 11,
+          "late": 0,
+          "both": 0,
+          "any_window": 11
+        },
+        "broader_late": {
+          "near": 11,
+          "late": 5,
+          "both": 3,
+          "any_window": 13
+        }
+      },
+      "selected": "broader_late",
+      "near_days": [
+        1,
+        90
+      ],
+      "late_days": [
+        91,
+        365
+      ],
+      "analysis": "descriptive_only",
+      "adjusted_treatments": [],
+      "pooled_treatments": [
+        "tx_0",
+        "tx_1",
+        "tx_2",
+        "tx_3",
+        "tx_4"
+      ]
+    }
+  },
+  "source_sha256": {
+    "analyse.py": "9a7b38ddad1e5fdf7ad3faac52e861e3264bf958a20b896c93051528af217f27",
+    "run.py": "61ed9566e4ac268ed5d4f3c75d266c5558980b025a7835b2e5e93f6929353461"
+  }
+}

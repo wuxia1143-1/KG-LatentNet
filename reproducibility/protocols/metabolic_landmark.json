@@ -26,5 +26,12 @@
   "source_sha256": {
     "run.py": "7c5f1fbf9d699fa695ac12c92e61f0d130d835000ea1514c47501426ecb4a62c"
   },
-  "medication_context_sha256": "aac411d6823e81aa4c202d21d1ea18bc1c333e26ed78bee099c5300965f42089"
+  "medication_context_sha256": "aac411d6823e81aa4c202d21d1ea18bc1c333e26ed78bee099c5300965f42089",
+  "calendar_sha256": "a02f8f51aaef2e1498858b3527d57c4ebaef477f1b45331156b2a92da0f6fc8c",
+  "valid_landmark_patients": 442,
+  "paired_patients": {
+    "LDL": 186,
+    "TG": 186,
+    "TC": 177
+  }
 }

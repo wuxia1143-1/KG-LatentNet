@@ -2,9 +2,20 @@
   "model": "delayed_duration_mse_1.2__0.4",
   "retraining": false,
   "interval": "(endpoint PET date - baseline PET date).days / 30.4375; unknown dates excluded only from dated analyses",
-  "bins": "[3,10), [10,16), [16,22), [22,28) months; non-overlapping completed-month interpretation; separate exact inclusive 3\u201327 sensitivity",
+  "bins": "[3,10), [10,16), [16,22), [22,28) months; non-overlapping completed-month interpretation; separate exact inclusive 3–27 sensitivity",
   "estimates": "Original OOF predictions, three-seed ensemble; no new prediction fitting. Same patients for each model.",
-  "inference": "20000 patient bootstrap stratified by original outer fold; 200000 paired patient swaps. Holm across six MAE/RMSE contrasts per subset. Across all four exact bins, additionally Holm across 24 contrasts.",
-  "continuous": "Diagnostic regressions of absolute OOF error or paired absolute-error difference on exact months, baseline TBR, and fold. Linear slope per 6 months and fixed cubic B-spline (knots 9,15,21; bounds 3,27), HC3 intervals and robust Wald tests. Holm over ten time tests in each dated subset. Not a model refit or causal analysis.",
-  "sha256": "f4a66447c81e77e3c21d03c72b7f48c11c110d7234b88be555f3170bb542db35"
+  "inference": "20,000 bootstraps stratified by original outer fold and 200,000 paired patient swaps. Holm across six MAE/RMSE contrasts per subset. The additional adjustment covers 30 tests across four exact bins and the pooled [3,28) subset.",
+  "continuous": "Absolute OOF error or KG minus Clinical Selector absolute error on elapsed months, baseline TBR and outer fold. Linear slope per six months and cubic B-spline with knots at 9, 15 and 21 months. Boundaries min(3, observed minimum) and max(27, observed maximum). HC3 intervals and robust Wald tests. Holm over ten tests per subset.",
+  "patients_with_paired_dates": 444,
+  "inclusive_3_to_27": 433,
+  "binned_3_to_28": 440,
+  "n_by_bin": [
+    197,
+    119,
+    73,
+    51
+  ],
+  "bootstrap_seed": 202611111,
+  "swap_seed": 202611112,
+  "table_x_bootstrap_seed": 202611031
 }

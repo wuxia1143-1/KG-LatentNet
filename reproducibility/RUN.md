@@ -39,6 +39,45 @@ The example passed from an independent export of the tracked files on Windows wi
 
 The archived environment was Linux x86_64 with Python 3.10.13, PyTorch 2.9.1+cu128 and CUDA 12.8. For a historical replay, record the package versions, device, controlled input and checkpoint versions, and the comparator source revisions available to the authorized team. Hardware, math libraries and retraining can affect numerical agreement. [Archived package versions](configs/analysis_package_versions.txt) and [data availability](../DATA_AVAILABILITY.md).
 
+## Which calendar to use
+
+The [version record](protocols/calendar_versions.json) provides SHA-256
+digests for the two controlled date manifests and the input audit. Both
+versions use the same 444 patients and follow-up endpoints.
+
+1. **Primary five-fold comparison.** Replay the original checkpoints,
+   patient memberships, fold-specific transformations and prediction
+   files. At training time 442 baseline scan dates were available. When
+   the availability of baseline PET or static laboratory context could
+   not be established, auxiliary forecast supervision was disabled for
+   that patient. The patient remained eligible for endpoint prediction.
+   A from-scratch replication of this training protocol needs the original
+   auxiliary eligibility mask.
+2. **Completed dates.** Verification of two baseline dates changed
+   `forecast_allowed` at 47 positions for one patient. The prepared
+   endpoint features, model time intervals, treatment records, tabular
+   matrix and targets were unchanged. The primary models were not
+   retrained after verification. Equivalence of a fresh fit with the
+   revised auxiliary mask has not been tested.
+3. **Reuse frozen outputs.** Apply the completed calendar to the original
+   out-of-fold predictions for Table X and the exact-time sensitivity
+   analysis. Replay the frozen projections for trajectory queries and
+   repeat the representative-case selection for Fig. 4(B). Keep the
+   recorded groups for Fig. 4(A), Fig. 5 and outer-fold membership.
+4. **Refit on eligible data.** For Table XI, apply the fixed
+   [chronological split](protocols/temporal_split.json) before fitting.
+   Use the [lipid](protocols/metabolic_landmark.json) and
+   [marker](protocols/biomarker_landmark.json) protocols for the separate
+   target-withheld day-90 analyses. Histories end strictly before the
+   landmark. No future sampling time enters the prediction inputs.
+
+The archived source is a snapshot. Its manuscript text, the historical
+trajectory check of 388 patients and the lipid completion metadata
+(184, 184, 175) predate calendar verification. In an authorized replay
+check the trajectory count against the eligible records (390) and obtain
+the lipid counts from [held-out fold totals](../experiment_summary/metabolic_fold_counts.csv)
+(186, 186, 177). Keep the archived inputs and outputs separate.
+
 ## Check the published outputs
 
 - Match outcomes, fold IDs and predictions by patient. Use one final composite prediction for KG-LatentNet and the mean of the repeated predictions for each comparator, then compute MAE, RMSE and pooled R² on the combined held-out patients. For the published main tables, the count is 444 per model. Retain aligned row order and the archived resampling settings when checking confidence intervals and paired tests. [Evaluation configuration](configs/reproduction.json) and [paired analysis source](archive/final_jbhi_robust_readout/code/analyse_prediction_statistics.py).

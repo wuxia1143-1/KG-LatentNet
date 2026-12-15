@@ -1,0 +1,86 @@
+{
+  "primary": {
+    "patients": 444,
+    "paired_pet_dates_at_fit": 442,
+    "manifest_sha256": "7e005764db3c24cfd3cd3afd34cb2ef6475b667e0f1239781c573b14e7ae725d",
+    "encoder_refit_for_calendar_update": false,
+    "reuse_original_auxiliary_eligibility": true
+  },
+  "completed": {
+    "paired_pet_dates": 444,
+    "manifest_sha256": "a02f8f51aaef2e1498858b3527d57c4ebaef477f1b45331156b2a92da0f6fc8c",
+    "baseline_dates_verified": 2,
+    "input_comparison": {
+      "static_dynamic_treatment_and_targets_unchanged": true,
+      "tabular_matrix_equal": true,
+      "differences_before_strict": [
+        "forecast_allowed"
+      ],
+      "differences_after_strict": [
+        "forecast_allowed"
+      ],
+      "changed_auxiliary_patients": 1,
+      "changed_auxiliary_slots": 47
+    }
+  },
+  "recorded_strata": [
+    199,
+    120,
+    74,
+    51
+  ],
+  "elapsed_months": "calendar days between PET scans / 30.4375",
+  "exact_followup_protocol": "exact_followup.json",
+  "chronological_holdout": {
+    "cutoff": "2023-07-11",
+    "known_baselines": 444,
+    "n_train": 282,
+    "n_test": 89,
+    "overlapping_intervals_excluded": 73,
+    "settings": "Frozen fold-0 comparator recipes",
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 20261215,
+    "permutation_draws": 200000,
+    "permutation_seed": 20261216,
+    "holm_tests": 6
+  },
+  "day90": {
+    "eligible": 442,
+    "endpoint_on_or_before_landmark": 2,
+    "lipid_protocol": "metabolic_landmark.json",
+    "marker_protocol": "biomarker_landmark.json"
+  },
+  "trajectory_replay": {
+    "min_active_days": 2,
+    "n": 390,
+    "relative_query_percent": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "without_history_at_query": [
+      36,
+      14,
+      5,
+      0
+    ],
+    "min_days_for_figure_4b": 3,
+    "scalar_gate_passes": 0,
+    "scalar_solutions": 24
+  },
+  "calendar_missingness": {
+    "intervals": [
+      "(3,9]",
+      "(9,15]",
+      "(15,21]",
+      "(21,27]"
+    ],
+    "patients_at_risk": [
+      441,
+      266,
+      140,
+      66
+    ]
+  }
+}

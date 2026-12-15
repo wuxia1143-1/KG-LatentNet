@@ -25,6 +25,8 @@
   },
   "locked_study": {
     "cohort_size": 444,
+    "calendar_versions": "reproducibility/protocols/calendar_versions.json",
+    "manuscript_results": "experiment_summary/README.md",
     "target": "Observed follow-up thoracic-aorta TBR",
     "outer_fold_indices": [0, 1, 2, 3, 4],
     "split_unit": "patient",
@@ -63,6 +65,9 @@
         {"family": "Original neural comparators", "draws": 200000, "seed": 202611033, "holm_mae_rmse_tests": 14},
         {"family": "Added neural comparators", "draws": 200000, "seed": 202611033, "holm_mae_rmse_tests": 6}
       ],
+      "table_v": "experiment_summary/table_v_performance.csv",
+      "table_x": "experiment_summary/subgroup_performance_20261215.csv",
+      "table_xi": "experiment_summary/temporal_validation.csv",
       "primary_table": "experiment_summary/primary_performance.csv",
       "extended_table": "experiment_summary/prediction_performance_extended_20261202.csv"
     },

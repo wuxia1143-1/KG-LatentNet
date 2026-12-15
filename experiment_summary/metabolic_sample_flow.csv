@@ -1,0 +1,13 @@
+marker,stage,n
+LDL,Original cohort,444
+LDL,Dated valid day90 landmark,442
+LDL,Available pre-landmark reference,345
+LDL,First actual future value days1to90,186
+TG,Original cohort,444
+TG,Dated valid day90 landmark,442
+TG,Available pre-landmark reference,346
+TG,First actual future value days1to90,186
+TC,Original cohort,444
+TC,Dated valid day90 landmark,442
+TC,Available pre-landmark reference,329
+TC,First actual future value days1to90,177

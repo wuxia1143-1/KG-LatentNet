@@ -1,0 +1,7 @@
+marker,score,n,estimate,ci_low,ci_high,p_raw,unit,nuisance_rank,bootstrap_draws,p_holm_6
+LDL,short,186,-0.4898374127951928,-3.777317307023476,2.997414852794924,0.7354632268386581,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
+LDL,delayed,186,1.0227906674488538,-5.913412082029394,8.399192859617743,0.7502624868756562,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
+TG,short,186,1.607788901325582,-2.3772549238774103,6.323484311424088,0.44297785110744464,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
+TG,delayed,186,-0.11863894206104303,-7.83724271305908,8.622255115166421,0.975951202439878,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
+TC,short,177,-0.38883334713675155,-2.056851734981694,1.5421718707661227,0.6703164841757913,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
+TC,delayed,177,1.949611320288682,-1.5510215420008993,5.842344316134428,0.29628518574071294,percentage points of relative change per member-standardized seed-average score unit,18,20000,1.0
